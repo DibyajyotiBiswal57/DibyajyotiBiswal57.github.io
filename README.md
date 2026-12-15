@@ -32,7 +32,7 @@
 
 - 👨‍💻 All of my projects are available on **[GitHub](https://github.com/DibyajyotiBiswal57?tab=repositories).**
 
-- 🌐 Check out my **[portfolio website](https://dibyajyoti.is-a.dev)** and **[programs collection](https://dibyajyotibiswal57.github.io/programs/).**
+- 🌐 Check out my **[portfolio website](https://dibyajyoti.is-a.dev)** to view all my projects.
 
 - 🤝 I'm looking for help with **living life and time management. Pls help me.**
 
@@ -78,5 +78,5 @@
 
 ## Stats
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DibyajyotiBiswal57/DibyajyotiBiswal57/main/profile-3d-contrib/profile-night-rainbow.svg?t=1790636205" />
+  <img src="https://raw.githubusercontent.com/DibyajyotiBiswal57/DibyajyotiBiswal57/main/profile-3d-contrib/profile-night-rainbow.svg?t=1797232930" />
 </p>
